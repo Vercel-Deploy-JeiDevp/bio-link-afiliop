@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+@theme {
+
+  /* COLORS */
+  --color-primary: #ef3976;
+  --color-background-light: #f8f6f6;
+  --color-background-dark: #221016;
+
+  /* FONT */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+
+  /* BORDER RADIUS */
+  --radius-default: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+}
